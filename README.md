@@ -61,8 +61,11 @@
 <div align="center">
   <h2>📊 GitHub Statistics</h2>
   <p>
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Umutk1nc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=0891B2" alt="Umutk1nc GitHub Stats" />
-    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Umutk1nc&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top Languages" />
+    <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Umutk1nc GitHub Stats" />
+    <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
+  </p>
+  <p>
+    <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
   </p>
 </div>
 
