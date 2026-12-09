@@ -10,9 +10,8 @@
 
 <br/>
 
-<!-- Profile Views & Quick Badges -->
+<!-- Quick Badges -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Umutk1nc&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile Views" />
   <a href="https://github.com/Umutk1nc?tab=followers">
     <img src="https://img.shields.io/github/followers/Umutk1nc?label=FOLLOWERS&style=for-the-badge&color=164E63&logo=github" alt="GitHub Followers" />
   </a>
@@ -62,8 +61,8 @@
 <div align="center">
   <h2>📊 GitHub Statistics</h2>
   <p>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Umutk1nc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=0891B2" alt="Umutk1nc GitHub Stats" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umutk1nc&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top Languages" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Umutk1nc&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=0891B2" alt="Umutk1nc GitHub Stats" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Umutk1nc&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top Languages" />
   </p>
 </div>
 
